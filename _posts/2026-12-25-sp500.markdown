@@ -176,7 +176,7 @@ VIX全称是Cboe Volatility Index 芝加哥期权交易所波动率指数，俗�
 **不要长期持有做多VIX的ETF**。
 持有做多VIX的ETF，比如VXX，买的是VIX期货。为了让组合期限永远保持在1个月，ETF每天收盘都需要换仓（展期），也就是卖掉一部分快到期的近月期货，买入更晚到期的期货。而期货近期便宜，远期贵，这样做就相当于低卖高卖。这种展期损耗（Contango Drag）导致VXX长期向下。
 
-![VXX走势图图](/img/in-post/2026-12-25-sp500/historial-chart.png)
+![VXX走势图图](/img/in-post/2026-12-25-sp500/vxx.png)
 
 [VXX走势图图](https://www.tradingview.com/symbols/CBOE-VXX/?timeframe=60M)
 
